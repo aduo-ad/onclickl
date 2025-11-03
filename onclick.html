@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+</head>
+<body>
+<form action="">
+  <input type="checkbox" name="hobby" value="1">1
+  <input type="checkbox" name="hobby" value="2">2
+  <input type="checkbox" name="hobby" value="3">3
+  <input type="checkbox" name="hobby" value="4">4
+  <input type="button" value="提交" id="start">
+</form>
+</body>
+<script>
+  document.querySelector('#start').onclick = function(){
+    var check = document.forms[0].hobby;
+    console.log(check);
+    var arr = [];
+    for (var i in check) {
+      if (check[i].checked) {
+        arr.push(check[i].value);
+      }
+    }
+      console.log(arr);
+  }
+</script>
+</html>
